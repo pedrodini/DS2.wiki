@@ -1,1 +1,1 @@
-![Modelo de classes de domínio](file:///C:/Users/pedvictord/Documents/Mackenzie/2%C2%BA%20Semestre%202020/Desenvolvimento%20de%20Sistemas%202/ClassDiagram%20-%20APP.png)
+![bosta de imagem](https://raw.githubusercontent.com/pedrodini/DS2/master/Processo.png)
