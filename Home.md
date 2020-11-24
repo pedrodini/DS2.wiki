@@ -1,8 +1,7 @@
-WIKI - DS2
+Projeto de desenvolvimento de sistemas | Aplicativo de Gestão de experiência em estabelecimentos 
 
-Grupo: 
+Nome: Pedro Dini 
+Tia: 31857345 
 
-Integrantes: 
-- Pedro Dini: 31857345
-- Renan Cardoso 
+Trabalho feito individualmente. 
 
