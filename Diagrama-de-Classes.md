@@ -1,1 +1,1 @@
-![Diagrama de Domínio](https://raw.githubusercontent.com/pedrodini/DS2/master/Diagrama%20de%20dom%C3%ADnio.jpg)
+![Diagrama de Domínio](https://raw.githubusercontent.com/pedrodini/DS2/master/Diagrama%20de%20classe%20UML.png)
